@@ -1,0 +1,11 @@
+strng="Python"
+print(type(strng))
+print(strng)
+print("Number of characters:",len(strng))
+print(strng[0])
+print(strng[1])
+print(strng[2])
+print(strng[3])
+print(strng[4])
+print(strng[5])
+print(strng[0:6])

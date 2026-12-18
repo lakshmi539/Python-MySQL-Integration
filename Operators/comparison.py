@@ -1,0 +1,12 @@
+x=25
+print(x>50)
+print(x>10)
+print(x<50)
+print(x<12)
+print(x>=10)
+print(x>=50)
+print(x<=50)
+print(x<=10)
+print(x==25)
+print(x==50)
+print(x!=9)

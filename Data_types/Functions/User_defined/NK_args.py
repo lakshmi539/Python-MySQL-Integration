@@ -1,0 +1,5 @@
+def numbers(*args):
+    print(args)
+    print(sum(args))
+numbers(1,2,3,4,5,6,7)
+numbers(1,2,3)

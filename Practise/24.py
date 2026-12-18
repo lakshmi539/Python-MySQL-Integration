@@ -1,0 +1,12 @@
+from datetime import datetime
+r=datetime.now()
+print(r.day)
+print(r.hour)
+print(r.month)
+print(r.year)
+ri=datetime.now().date()
+ro=datetime.now().time()
+print(ri)
+print(ro)
+p=datetime.now()
+print(p.strftime("%-d-%-m-%-Y"))
